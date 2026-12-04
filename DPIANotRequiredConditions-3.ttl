@@ -1,0 +1,1606 @@
+
+@prefix impacto:  <https://tyttikatariina.github.io/IMPACTO/#> .
+@prefix hapt:     <https://tyttikatariina.github.io/HAPT/#> .
+@prefix sector-health: <https://w3id.org/dpv/sector/health#> .
+@prefix sector-finance: <https://w3id.org/dpv/sector/finance#> .
+@prefix tech:     <https://w3id.org/dpv/tech#> .
+@prefix dpv:      <https://w3id.org/dpv#> .
+@prefix loc:      <https://w3id.org/dpv/loc#> .
+@prefix eu-gdpr:  <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix skos:     <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct:      <http://purl.org/dc/terms/> .
+@prefix at: 	  <https://w3id.org/dpv/legal/at#> .
+@prefix be: 	  <https://w3id.org/dpv/legal/be#> .
+@prefix bg: 	  <https://w3id.org/dpv/legal/bg#> .
+@prefix cy: 	  <https://w3id.org/dpv/legal/cy#> .
+@prefix cz: 	  <https://w3id.org/dpv/legal/cz#> .
+@prefix de: 	  <https://w3id.org/dpv/legal/de#> .
+@prefix dk:	  	  <https://w3id.org/dpv/legal/dk#> .
+@prefix ee: 	  <https://w3id.org/dpv/legal/ee#> .
+@prefix es:	  	  <https://w3id.org/dpv/legal/es#> .
+@prefix fi: 	  <https://w3id.org/dpv/legal/fi#> .
+@prefix fr: 	  <https://w3id.org/dpv/legal/fr#> .
+@prefix gr: 	  <https://w3id.org/dpv/legal/gr#> .
+@prefix hr: 	  <https://w3id.org/dpv/legal/hr#> .
+@prefix hu: 	  <https://w3id.org/dpv/legal/hu#> .
+@prefix ie: 	  <https://w3id.org/dpv/legal/ie#> .
+@prefix is: 	  <https://w3id.org/dpv/legal/is#> .
+@prefix it: 	  <https://w3id.org/dpv/legal/it#> .
+@prefix li: 	  <https://w3id.org/dpv/legal/li#> .
+@prefix lt: 	  <https://w3id.org/dpv/legal/lt#> .
+@prefix lu: 	  <https://w3id.org/dpv/legal/lu#> .
+@prefix lv: 	  <https://w3id.org/dpv/legal/lv#> .
+@prefix mt: 	  <https://w3id.org/dpv/legal/mt#> .
+@prefix nl: 	  <https://w3id.org/dpv/legal/nl#> .
+@prefix no: 	  <https://w3id.org/dpv/legal/no#> .
+@prefix pl: 	  <https://w3id.org/dpv/legal/pl#> .
+@prefix pt: 	  <https://w3id.org/dpv/legal/pt#> .
+@prefix ro: 	  <https://w3id.org/dpv/legal/ro#> .
+@prefix se: 	  <https://w3id.org/dpv/legal/se#> .
+@prefix si:	      <https://w3id.org/dpv/legal/si#> .
+@prefix sk: 	  <https://w3id.org/dpv/legal/sk#> .
+
+###############################################################################
+# Art. 35(5) DPIA Not Required lists (White lists of processing activities)
+###############################################################################
+
+at:DPIANotRequiredList a hapt:DPIANotRequiredList ;
+    skos:prefLabel "DPIA Not Required list (AT)"@en ;
+    rdfs:label "DPIA Not Required list (AT)"@en ;
+    skos:definition "List of processing operations for which no data protection impact assessment is required, published by the supervisory authority of AT under GDPR Art. 35(5)."@en ;
+    dpv:hasJurisdiction loc:AT ;
+    dct:source "GDPR Art. 35(5)"@en .
+cz:DPIANotRequiredList a hapt:DPIANotRequiredList ;
+    skos:prefLabel "DPIA Not Required list (CZ)"@en ;
+    rdfs:label "DPIA Not Required list (CZ)"@en ;
+    skos:definition "List of processing operations for which no data protection impact assessment is required, published by the supervisory authority of CZ under GDPR Art. 35(5)."@en ;
+    dpv:hasJurisdiction loc:CZ ;
+    dct:source "GDPR Art. 35(5)"@en .
+es:DPIANotRequiredList a hapt:DPIANotRequiredList ;
+    skos:prefLabel "DPIA Not Required list (ES)"@en ;
+    rdfs:label "DPIA Not Required list (ES)"@en ;
+    skos:definition "List of processing operations for which no data protection impact assessment is required, published by the supervisory authority of ES under GDPR Art. 35(5)."@en ;
+    dpv:hasJurisdiction loc:ES ;
+    dct:source "GDPR Art. 35(5)"@en .
+fr:DPIANotRequiredList a hapt:DPIANotRequiredList ;
+    skos:prefLabel "DPIA Not Required list (FR)"@en ;
+    rdfs:label "DPIA Not Required list (FR)"@en ;
+    skos:definition "List of processing operations for which no data protection impact assessment is required, published by the supervisory authority of FR under GDPR Art. 35(5)."@en ;
+    dpv:hasJurisdiction loc:FR ;
+    dct:source "GDPR Art. 35(5)"@en .
+hr:DPIANotRequiredList a hapt:DPIANotRequiredList ;
+    skos:prefLabel "DPIA Not Required list (HR)"@en ;
+    rdfs:label "DPIA Not Required list (HR)"@en ;
+    skos:definition "List of processing operations for which no data protection impact assessment is required, published by the supervisory authority of HR under GDPR Art. 35(5)."@en ;
+    dpv:hasJurisdiction loc:HR ;
+    dct:source "GDPR Art. 35(5)"@en .
+it:DPIANotRequiredList a hapt:DPIANotRequiredList ;
+    skos:prefLabel "DPIA Not Required list (IT)"@en ;
+    rdfs:label "DPIA Not Required list (IT)"@en ;
+    skos:definition "List of processing operations for which no data protection impact assessment is required, published by the supervisory authority of IT under GDPR Art. 35(5)."@en ;
+    dpv:hasJurisdiction loc:IT ;
+    dct:source "GDPR Art. 35(5)"@en .
+lv:DPIANotRequiredList a hapt:DPIANotRequiredList ;
+    skos:prefLabel "DPIA Not Required list (LV)"@en ;
+    rdfs:label "DPIA Not Required list (LV)"@en ;
+    skos:definition "List of processing operations for which no data protection impact assessment is required, published by the supervisory authority of LV under GDPR Art. 35(5)."@en ;
+    dpv:hasJurisdiction loc:LV ;
+    dct:source "GDPR Art. 35(5)"@en .
+nl:DPIANotRequiredList a hapt:DPIANotRequiredList ;
+    skos:prefLabel "DPIA Not Required list (NL)"@en ;
+    rdfs:label "DPIA Not Required list (NL)"@en ;
+    skos:definition "List of processing operations for which no data protection impact assessment is required, published by the supervisory authority of NL under GDPR Art. 35(5)."@en ;
+    dpv:hasJurisdiction loc:NL ;
+    dct:source "GDPR Art. 35(5)"@en .
+
+eu-gdpr:DPIANotRequiredList a hapt:DPIANotRequiredList ;
+    skos:prefLabel "DPIA Not Required List"@en ;
+    rdfs:label "DPIA Not Required List"@en ;
+    skos:definition "Exemptions from the obligation to carry out a data protection impact assessment arising from the GDPR itself and from EDPB guidance."@en ;
+    dct:source "GDPR Art. 35(1), 35(5), 35(10); EDPB WP248rev.01"@en .
+    dpv:hasJurisdiction loc:AT, loc:BE, loc:BG, loc:HR, loc:CY, loc:CZ, loc:DK, loc:EE, loc:FI, loc:FR, loc:DE, loc:GR, loc:HU, loc:IS, loc:IE, loc:IT, loc:LV, loc:LI, loc:LT, loc:LU, loc:MT, loc:NL, loc:NO, loc:PL, loc:PT, loc:RO, loc:SK, loc:SI, loc:ES, loc:SE .
+
+
+###############################################################################
+# DPIA Not Required Conditions
+###############################################################################
+
+eu-gdpr:CN1 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to Article 35(1) of the GDPR: Where the processing is not likely to result in a high risk to the rights and freedoms of natural persons."@en ;
+    dpv:hasRiskLevel hapt:dpv-RiskLevelNotHigh ;
+    dct:source eu-gdpr:DPIANotRequiredList ;
+    dct:identifier "CN1" ;
+    dpv:hasJurisdiction loc:AT, loc:BE, loc:BG, loc:HR, loc:CY, loc:CZ, loc:DK, loc:EE, loc:FI, loc:FR, loc:DE, loc:GR, loc:HU, loc:IS, loc:IE, loc:IT, loc:LV, loc:LI, loc:LT, loc:LU, loc:MT, loc:NL, loc:NO, loc:PL, loc:PT, loc:RO, loc:SK, loc:SI, loc:ES, loc:SE .
+
+eu-gdpr:CN2 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to Article 35 of the GDPR: When the nature, scope, context and purposes of the processing are very similar to the processing for which a DPIA has already been carried out"@en ;
+    hapt:hasExemptionBasis hapt:dpv-ExistingDPIAReuse ;
+    dct:source eu-gdpr:DPIANotRequiredList ;
+    dct:identifier "CN2" ;
+    dpv:hasJurisdiction loc:AT, loc:BE, loc:BG, loc:HR, loc:CY, loc:CZ, loc:DK, loc:EE, loc:FI, loc:FR, loc:DE, loc:GR, loc:HU, loc:IS, loc:IE, loc:IT, loc:LV, loc:LI, loc:LT, loc:LU, loc:MT, loc:NL, loc:NO, loc:PL, loc:PT, loc:RO, loc:SK, loc:SI, loc:ES, loc:SE .
+
+eu-gdpr:CN3 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to Article 35 of the GDPR: Where a processing operation, pursuant to point (c) or (e) of article 6(1), has a legal basis in EU or Member State law, where the law regulates the specific processing operation and where a DPIA has already been carried out as part of the establishment of that legal basis (Article 35(10))21, except if a Member state has stated it to be necessary to carry out a DPIA prior processing activities"@en ;
+    dpv:hasLegalBasis hapt:dpv-LegalBasisExemption ;
+    dct:source eu-gdpr:DPIANotRequiredList ;
+    dct:identifier "CN3" ;
+    dpv:hasJurisdiction loc:AT, loc:BE, loc:BG, loc:HR, loc:CY, loc:CZ, loc:DK, loc:EE, loc:FI, loc:FR, loc:DE, loc:GR, loc:HU, loc:IS, loc:IE, loc:IT, loc:LV, loc:LI, loc:LT, loc:LU, loc:MT, loc:NL, loc:NO, loc:PL, loc:PT, loc:RO, loc:SK, loc:SI, loc:ES, loc:SE .
+
+eu-gdpr:CN4 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to Article 35 of the GDPR: Where the processing is included on the optional list (established by the supervisory authority) of processing operations for which no DPIA is required (Article 35(5))"@en ;
+    dpv:hasEntity hapt:dpv-DataProtectionAuthorityGuidance ;
+    dpv:hasSource hapt:dpv-WhiteListActivity ;
+    dct:source eu-gdpr:DPIANotRequiredList ;
+    dct:identifier "CN4" ;
+    dpv:hasJurisdiction loc:AT, loc:BE, loc:BG, loc:HR, loc:CY, loc:CZ, loc:DK, loc:EE, loc:FI, loc:FR, loc:DE, loc:GR, loc:HU, loc:IS, loc:IE, loc:IT, loc:LV, loc:LI, loc:LT, loc:LU, loc:MT, loc:NL, loc:NO, loc:PL, loc:PT, loc:RO, loc:SK, loc:SI, loc:ES, loc:SE .
+
+
+at:CN5a a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing of personal data in the context of any business relationship with customers and suppliers, including 
+systematic recording of all business transactions relating to income and expenses."@en ;
+    dpv:hasData hapt:dpv-IncomeData ;
+    dpv:hasData hapt:dpv-BusinessTransactions ;
+    dpv:hasEntity hapt:dpv-ServiceCustomer ;
+    dpv:hasPurpose hapt:dpv-BusinessRelationshipManagement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN5" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN5b a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing of personal data in the context of any business relationship with customers and suppliers, including 
+systematic recording of all business transactions relating to income and expenses."@en ;
+    dpv:hasData hapt:dpv-IncomeData ;
+    dpv:hasData hapt:dpv-BusinessTransactions ;
+    dpv:hasEntity hapt:dpv-ServiceSupplier ;
+    dpv:hasPurpose hapt:dpv-BusinessRelationshipManagement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN5" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN5c a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing of personal data in the context of any business relationship with customers and suppliers, including 
+systematic recording of all business transactions relating to income and expenses."@en ;
+    dpv:hasData hapt:dpv-ExpenseData ;
+    dpv:hasData hapt:dpv-BusinessTransactions ;
+    dpv:hasEntity hapt:dpv-ServiceCustomer ;
+    dpv:hasPurpose hapt:dpv-BusinessRelationshipManagement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN5" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN5d a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing of personal data in the context of any business relationship with customers and suppliers, including 
+systematic recording of all business transactions relating to income and expenses."@en ;
+    dpv:hasData hapt:dpv-ExpenseData ;
+    dpv:hasData hapt:dpv-BusinessTransactions ;
+    dpv:hasEntity hapt:dpv-ServiceSupplier ;
+    dpv:hasPurpose hapt:dpv-BusinessRelationshipManagement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN5" ;
+    dpv:hasJurisdiction loc:AT ;
+	skos:scopeNote "Processing activities of companies that process data about third parties (not clients of the controller) with whom the companies have no business relationship (such as detective agencies, debt collection agencies 
+or credit agencies) are not covered by this exception."@en . 
+dpv:isNotApplicableFor hapt:dpv-DetectiveAgency ;
+dpv:isNotApplicableFor hapt:dpv-DebtCollectionAgency ;
+dpv:isNotApplicableFor hapt:dpv-CreditAgency ;
+
+
+at:CN6a  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and keeping evidence of personal data for payroll, payroll and compliance with recording, information 
+and reporting obligations, insofar as this is necessary on the basis of laws or norms of collective legal design or employment contract obligations."@en ;
+    dpv:hasJustification hapt:justifications-CollectiveLegalNorm ;
+	dpv:hasData hapt:pd-Payroll ;
+    dpv:hasPurpose hapt:dpv-RecordKeeping ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN6" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN6b  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and keeping evidence of personal data for payroll, payroll and compliance with recording, information 
+and reporting obligations, insofar as this is necessary on the basis of laws or norms of collective legal design or employment contract obligations."@en ;
+    dpv:hasLegalBasis dpv:EmploymentContract ;
+	dpv:hasData hapt:pd-Payroll ;
+    dpv:hasPurpose hapt:dpv-RecordKeeping ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN6" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN6c  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and keeping evidence of personal data for payroll, payroll and compliance with recording, information 
+and reporting obligations, insofar as this is necessary on the basis of laws or norms of collective legal design or employment contract obligations."@en ;
+    dpv:hasApplicableLaw legal-ex:Example ;
+	dpv:hasData hapt:pd-Payroll ;
+    dpv:hasPurpose hapt:dpv-RecordKeeping ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN6" ;
+    dpv:hasJurisdiction loc:AT .
+
+
+at:CN7a a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:tech-StatisticalEvaluations ;
+    dpv:hasDataSubject hapt:dpv-CivilServant ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7b a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelMeasures ; 
+    dpv:hasDataSubject hapt:dpv-CivilServant ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7c a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose dpv:PersonnelPayment ;
+    dpv:hasDataSubject hapt:dpv-CivilServant ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7d a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelTraining ;
+    dpv:hasDataSubject hapt:dpv-CivilServant ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7e a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:tech-StatisticalEvaluations ;
+    dpv:hasDataSubject hapt:dpv-Deputies ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7f a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelMeasures ; 
+    dpv:hasDataSubject hapt:dpv-Deputies ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7g a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose dpv:PersonnelPayment ;
+    dpv:hasDataSubject hapt:dpv-Deputies ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7h a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelTraining ;
+    dpv:hasDataSubject hapt:dpv-Deputies ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7i a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:tech-StatisticalEvaluations ;
+    dpv:hasDataSubject hapt:dpv-PersonnelInTraining  ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7j a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelMeasures ; 
+    dpv:hasDataSubject hapt:dpv-PersonnelInTraining  ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7k a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose dpv:PersonnelPayment ;
+    dpv:hasDataSubject hapt:dpv-PersonnelInTraining  ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7l a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelTraining ;
+    dpv:hasDataSubject hapt:dpv-PersonnelInTraining  ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7m a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:tech-StatisticalEvaluations ;
+    dpv:hasDataSubject hapt:dpv-PublicServant ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7n a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelMeasures ; 
+    dpv:hasDataSubject hapt:dpv-PublicServant ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7o a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose dpv:PersonnelPayment ;
+    dpv:hasDataSubject hapt:dpv-PublicServant ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7p a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelTraining ;
+    dpv:hasDataSubject hapt:dpv-PublicServant ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7q a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:tech-StatisticalEvaluations ;
+    dpv:hasDataSubject hapt:dpv-StaffOnContract ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7r a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelMeasures ; 
+    dpv:hasDataSubject hapt:dpv-StaffOnContract ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7s a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose dpv:PersonnelPayment ;
+    dpv:hasDataSubject hapt:dpv-StaffOnContract ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7t a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelTraining ;
+    dpv:hasDataSubject hapt:dpv-StaffOnContract ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7u a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:tech-StatisticalEvaluations ;
+    dpv:hasDataSubject hapt:dpv-TemporaryStaff ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7v a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelMeasures ; 
+    dpv:hasDataSubject hapt:dpv-TemporaryStaff ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7w a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose dpv:PersonnelPayment ;
+    dpv:hasDataSubject hapt:dpv-TemporaryStaff ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN7x a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and evident of service law, salary-related, training-related and other personal data directly related to 
+the employment relationship of public servants and other persons paid by those responsible for the public sector (such as civil servants, contract staff, persons in training, temporary staff, but also deputies and civil servants) as 
+well as volunteers and civil servants (each without remuneration) by the service authorities and personnel departments for the purpose of individual personnel measures and statistical evaluations."@en ;
+	dpv:hasResponsibleEntity dpv:PublicSectorBody ;
+	dpv:hasPurpose hapt:dpv-PersonnelTraining ;
+    dpv:hasDataSubject hapt:dpv-TemporaryStaff ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN7" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN8 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing and preservation of personal data of applicants, if this data has been provided by the data subject."@en ;
+	dpv:hasHumanSubject dpv:Applicant ;
+	dpv:hasPersonalData dpv:ProvidedPersonalData ;
+	dpv:hasProcessing dpv:Store ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN8" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN9a a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing of special categories of personal data within the meaning of Art. 9 and a processing of personal data on criminal convictions and criminal offences within the meaning of Art. 10 GDPR within the framework of this exception are only permitted on the basis of a statutory authorization or on the basis of legal obligations."@en ;
+    dpv:hasPersonalData dpv:SpecialCategoryPersonalData ;
+    dpv:hasJustification hapt:dpv-StatutoryAuthorisation ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN9" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN9b  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria: Processing of special categories of personal data within the meaning of Art. 9 and a processing of personal data on criminal convictions and criminal offences within the meaning of Art. 10 GDPR within the framework of this exception are only permitted on the basis of a statutory authorization or on the basis of legal obligations."@en ;
+    dpv:hasPersonalData dpv:SpecialCategoryPersonalData ;
+    dpv:hasLegalBasis  dpv:Ex. ("any of the legal basis") ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN9" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN10  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "Maintenance of member lists, evidence of membership and funding fees, contact with members or sponsors of bodies under public and private law, in particular associations and partnerships, as well as support 
+for members and sponsors."@en ;
+    dpv:hasPurpose hapt:dpv-MemberListMaintenance, hapt:dpv-FundingManagement, hapt:dpv-MemberContact, hapt:dpv-SponserContact, hapt:dpv-MembershipManagement, hapt:dpv-SponserManagement ;
+	dpv:hasPersonalData hapt:pd-MemberContact, pd:GroupMembership, hapt:pd-Membership ;
+    dpv:hasEntity hapt:dpv-Association ;
+	dpv:hasContext hapt:dpv-Parternship  ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN10" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN11a a impacto:eu-gdpr-DPIANotRequiredProcess ;
+	skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of own or purchased customer and interested party data for the business initiation 
+regarding the own delivery or service offer as well as for the implementation of advertising measures and newsletter dispatch."@en ;
+    dpv:hasEntity hapt:dpv-InterestedParty ;
+    dpv:hasPurpose hapt:dpv-BusinessInitiation ;
+	dpv:hasHumanSubject dpv:Customer ;
+	dpv:hasSubject hapt:dpv-InterestedParty ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN11" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN11b a impacto:eu-gdpr-DPIANotRequiredProcess ;
+	skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of own or purchased customer and interested party data for the business initiation 
+regarding the own delivery or service offer as well as for the implementation of advertising measures and newsletter dispatch."@en ;
+    dpv:hasEntity hapt:dpv-InterestedParty ;
+    dpv:hasPurpose hapt:dpv-DeliveryOffering ;
+	dpv:hasHumanSubject dpv:Customer ;
+	dpv:hasSubject hapt:dpv-InterestedParty ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN11" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN11c a impacto:eu-gdpr-DPIANotRequiredProcess ;
+	skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of own or purchased customer and interested party data for the business initiation 
+regarding the own delivery or service offer as well as for the implementation of advertising measures and newsletter dispatch."@en ;
+    dpv:hasEntity hapt:dpv-InterestedParty ;
+    dpv:hasPurpose hapt:dpv-NewsletterDistribution ;
+	dpv:hasHumanSubject dpv:Customer ;
+	dpv:hasSubject hapt:dpv-InterestedParty ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN11" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN11d a impacto:eu-gdpr-DPIANotRequiredProcess ;
+	skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of own or purchased customer and interested party data for the business initiation 
+regarding the own delivery or service offer as well as for the implementation of advertising measures and newsletter dispatch."@en ;
+    dpv:hasEntity hapt:dpv-InterestedParty ;
+    dpv:hasPurpose hapt:dpv-ServiceOffering ;
+	dpv:hasHumanSubject dpv:Customer ;
+	dpv:hasSubject hapt:dpv-InterestedParty ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN11" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN11e a impacto:eu-gdpr-DPIANotRequiredProcess ;
+	skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of own or purchased customer and interested party data for the business initiation 
+regarding the own delivery or service offer as well as for the implementation of advertising measures and newsletter dispatch."@en ;
+    dpv:hasEntity hapt:dpv-InterestedParty ;
+    dpv:hasPurpose dpv:Advertising ;
+	dpv:hasHumanSubject dpv:Customer ;
+	dpv:hasSubject hapt:dpv-InterestedParty ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN11" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN12 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Inventory management (management of inventory records), 
+support for the exchange of goods and the company's accounting, ancillary and auxiliary records of suppliers related to inventory management, acquisition costs and management of the allocation of 
+hardware and software to computer system users."@en ;
+    dpv:hasPurpose hapt:dpv-InventoryManagement, hapt:dpv-ExchangeOfGoods, hapt:dpv-Accounting, hapt:dpv-HardwareUserAllocation, hapt:dpv-SoftwareUserAllocation  ;
+	dpv:hasData hapt:dpv-AcquisitionCosts, hapt:dpv-AncillaryRecords, hapt:dpv-AuxiliaryRecords ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN12" ;
+    dpv:hasJurisdiction loc:AT .
+
+
+at:CN13 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data within the framework of registers, 
+evidence or books established by Union, federal or state law, provided that no personal data within the meaning of Art. 9 and 10 GDPR are processed."@en ;
+   	dpv:hasPurpose hapt:dpv-StatutoryRecordKeeping ;
+	dpv:hasContext hapt:dpv-DataRegister ;
+	dpv:hasData hapt:dpv-NationalLevelRegisters, hapt:dpv-PersonalDataRegisters, hapt:dpv-UnionLevelRegisters ;
+	dpv:hasApplicableLaw hapt:dpv-UnionLaw, hapt:dpv-FederalLaw, hapt:dpv-StateLaw;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN13" ;
+    dpv:hasJurisdiction loc:AT .
+
+
+at:CN14a a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Management of usernames and passwords as well as system access logging."@en ;
+    dpv:hasTechnicalMeasure hapt:dpv-AccessLogins ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN14" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN14b a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Management of usernames and passwords as well as system access logging."@en ;
+	dpv:hasPurpose dpv:UsernameManagement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN14" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN14c a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Management of usernames and passwords as well as system access logging."@en ;
+	dpv:hasPurpose dpv:PasswordManagement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN14" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN15 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Control of the authorization of access to buildings and delimited areas by the owner or 
+authorized user with the help of systems that process personal data with automated assistance, whereby no biometric data of data subjects are processed. The mere real-time reproduction of facial images is covered by this exception."@en ;
+    dpv:hasDataSource hapt:dpv-ImageData, hapt:dpv-VideoData, hapt:pd-FacialImages ;
+    dpv:isImplementedUsingTechnology hapt:tech-AutomatedAssistance ;
+	dpv:hasPurpose dpv:PhysicalAccessControl ;
+	dpv:hasLocation dpv:PrivateLocation ;
+	dpv:isNotApplicableFor pd:Biometric ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN15" ;
+    dpv:hasJurisdiction loc:AT .
+
+
+at:CN16 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Stationary image processing and associated acoustic processing for monitoring purposes 
+(video surveillance). Subject to conditions. Spatial recording area: Localities over which the person responsible is authorized to dispose. The video surveillance may not extend beyond the property, with the exception of an 
+inevitable inclusion of public traffic areas to the extent of up to half a meter measured from the property boundary of the monitored object. In addition, video surveillance may not be operated in places that represent the most 
+personal area of life of people. Storage period: Recorded personal data must be deleted by the controller after 72 hours at the latest, unless a longer storage period has been expressly stipulated in a law, by an official legal act, 
+in a works agreement or with the consent of the personnel representation. Identification: The prerequisite for the exception is the appropriate identification of the image processing by the person responsible. In any case, the person 
+responsible must be clearly stated from the marking."@en ;
+	dpv:hasPurpose hapt:dpv-VideoSurveillance, hapt:dpv-Monitoring ;
+   	dpv:hasData tech:VideoContent, tech:AudioContent, hapt:tech-StationaryImages ;
+	dpv:hasContext hapt:dpv-PropertyBoundaryLimitation ;
+	dpv:isNotApplicableFor dpv:PrivateLocation ;
+	dpv:hasStorageCondition hapt:dpv-RetentionPeriod "PT72H"^^xsd:duration ; ("add into usage note unless a longer storage period has been expressly stipulated in a law, by an official legal act, 
+in a works agreement or with the consent of the personnel representation into definition of retention period"@en)
+	dpv:hasResponsibleEntity dpv:Organisation ; 
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN16" ;
+    dpv:hasJurisdiction loc:AT ;
+	dct:scopeNote " The organisation or person responsbile for the image processing must be clearly identifiable, it must be made clear who is responsible and this must be demonstrated by a mark or sign"@en . 
+
+
+at:CN17a  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Image and acoustic processing, which serve the preventive protection of persons or things on
+private properties used for residential purposes, which are used exclusively by the person responsible and by all authorized users living in the common household. The prerequisite is the consent of all authorized users."@en ;
+    dpv:hasPurpose hapt:dpv-PersonsPreventativeProtection, hapt:dpv-ResidentialPurpose  ;
+	dpv:hasJustification dpv:ConsentProvided ;
+    dpv:hasEntity hapt:dpv-PropertyOwner, hapt:dpv-AuthorisedUser ;
+	dpv:hasData tech:ImageContent, tech:AudioContent ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN17" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN17b  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Image and acoustic processing, which serve the preventive protection of persons or things on
+private properties used for residential purposes, which are used exclusively by the person responsible and by all authorized users living in the common household. The prerequisite is the consent of all authorized users."@en ;
+    dpv:hasPurpose hapt:dpv-PropertyPreventativeProtection, hapt:dpv-ResidentialPurpose ;
+	dpv:hasJustification dpv:ConsentProvided ;
+    dpv:hasEntity hapt:dpv-PropertyOwner, hapt:dpv-AuthorisedUser ;
+	dpv:hasData tech:ImageContent, tech:AudioContent ;
+  	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN17" ;
+    dpv:hasJurisdiction loc:AT .
+
+
+at:CN18a  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Image and acoustic processing, which are necessary for the preventive protection of persons 
+or things in generally accessible places that are subject to the house law of the person responsible, due to violations of law that have already occurred or a special potential hazard in the nature of the place and no suitable means 
+is available. In cases where employee representatives have to be formed, the existence of a valid works agreement or a valid consent of the personnel representation, which regulates the implementation of video surveillance, is a prerequisite.
+This exception does not apply to places that may be entered due to an existing contract obligation or due to the public interest of anyone."@en ;
+    dpv:hasPurpose hapt:dpv-PreventativeProtectionOfThings ;
+    dpv:hasPurpose hapt:dpv-PreventativeProtectionOfPersons ;
+	dpv:hasData tech:ImageContent, tech:AudioContent ;
+	dpv:hasLocation hapt:dpv-PotentiallyHazardousLocation ;
+	dpv:hasStatus hapt:dpv-ViolationOccured ;
+	dpv:hasLocation hapt:dpv-PotentiallyHazardousLocation ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN18" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN18b  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Image and acoustic processing, which are necessary for the preventive protection of persons 
+or things in generally accessible places that are subject to the house law of the person responsible, due to violations of law that have already occurred or a special potential hazard in the nature of the place and no suitable means 
+is available. In cases where employee representatives have to be formed, the existence of a valid works agreement or a valid consent of the personnel representation, which regulates the implementation of video surveillance, is a prerequisite.
+This exception does not apply to places that may be entered due to an existing contract obligation or due to the public interest of anyone."@en ;
+    dpv:hasPurpose hapt:dpv-PreventativeProtectionOfThings ;
+    dpv:hasPurpose hapt:dpv-PreventativeProtectionOfPersons ;
+	dpv:hasData tech:ImageContent, tech:AudioContent ;
+	dpv:hasLocationLocality hapt:dpv-Workplace ;
+	dpv:hasJustification justifications:ConsentProvided ;
+	dpv:hasLegalBasis dpv:ControllerDataSubjectAgreement ;
+	dpv:isNotApplicableFor dpv:PubliclyAssessibleSpace, hapt:dpv-ContractuallyAccessiblePlace, hapt:dpv-PublicInterestAccessiblePlace ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN18" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN19 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of image and acoustic data transmittions in real time without recording."@en ;
+    dpv:hasContext hapt:dpv-RealtimeDataTransmissionWithoutStorage ;
+	dpv:hasData tech:VideoContent, tech:AudioContent ;
+	dpv:isNotApplicableFor hapt:dpv-Recording, hapt:dpv-DataStorage ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN19" ;
+    dpv:hasJurisdiction loc:AT .
+
+
+at:CN20 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Image and acoustic processing that exclusively pursue a documentation interest that is not 
+aimed at the identifying recording of uninvolved persons or the targeted recording of objects that are suitable for the indirect identification of such persons. Criminal, administrative or civil law purposes may not be prosecuted
+within the framework of this exception."@en ;
+    dpv:hasPurpose hapt:dpv-Documentation ;
+	dpv:hasData tech:ImageContent, tech:AudioContent ;
+	dpv:isNotApplicableFor hapt:dpv-Identification, hapt:dpv-Recording, hapt:sector-law-CriminalLaw (under purpose), hapt:sector-law-CivilLaw (under purpose), hapt:dpv-AdministrativeLaw (under purpose), hapt:dpv-UninvolvedPerson, hapt:dpv-IndirectIdentification ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN20" ;
+    dpv:hasJurisdiction loc:AT .
+
+
+at:CN21  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Patient management and fee 
+billing of individual doctors, dentists and dentists as well as patient/client management and fee billing of other freelance or commercially active individually active 
+health service providers and pharmacies."@en ;
+	dpv:hasEntity hapt:dpv-IndividualHealthcarePractitioner ;
+	dpv:hasHumanSubject dpv:Patient ;
+    dpv:hasEntity hapt:sector-health-Dentist, hapt:sector-health-IndividualDoctor, hapt:sector-health-Pharmacy ;
+    dpv:hasPurpose hapt:dpv-Billing, hapt:sector-health-PatientCareAdministration, hapt:sector-health-PatientCareBilling, sector-health:PatientInformationManagement, sector-health:PatientManagement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN21" ;
+    dpv:hasJurisdiction loc:AT .
+
+
+at:CN22 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Data processing of legal advisory and business advisory professions, such as individual lawyers, 
+notaries, patent lawyers, business trustees, tax consultants and management consultants within the framework of their professional practice."@en ;
+    dpv:hasEntity hapt:dpv-BusinessTrustees, hapt:dpv-ManagementConsultants, hapt:dpv-Notaries, hapt:dpv-PatentLawyer, hapt:dpv-TaxConsultants ;
+    dpv:hasPurpose hapt:dpv-BusinessAdvisoryServices, hapt:dpv-LegalAdvisoryServices, sector-law:LegalAdvice ;
+	dpv:hasOrganisation hapt:dpv-IndividualLegalPractitioner ;
+	dpv:hasContext hapt:dpv-ProfessionalConfidentialityRelationship ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN22" ;
+    dpv:hasJurisdiction loc:AT .
+	
+
+at:CN23a  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data for archival purposes in the public interest, scientific or historical 
+research purposes or statistical purposes on the basis of special legal provisions or with the consent of the data subject."@en ;
+    dpv:hasPurpose hapt:dpv-Archive ;
+   	dpv:hasLegalBasis dpv:PublicInterest ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN23" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN23b  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data for archival purposes in the public interest, scientific or historical 
+research purposes or statistical purposes on the basis of special legal provisions or with the consent of the data subject."@en ;
+    dpv:hasPurpose hapt:dpv-ScientificResearch ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN23" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN23c  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data for archival purposes in the public interest, scientific or historical 
+research purposes or statistical purposes on the basis of special legal provisions or with the consent of the data subject."@en ;
+    dpv:hasPurpose hapt:dpv-HistoricalResearch ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN23" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN23d  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data for archival purposes in the public interest, scientific or historical 
+research purposes or statistical purposes on the basis of special legal provisions or with the consent of the data subject."@en ;
+    dpv:hasPurpose hapt:dpv-Statistics ;
+	dpv:hasLegalBasis dpv:LegalBasis ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN23" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN23e  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data for archival purposes in the public interest, scientific or historical 
+research purposes or statistical purposes on the basis of special legal provisions or with the consent of the data subject."@en ;
+    dpv:hasPurpose hapt:dpv-Statistics ;
+	dpv:hasLegalBasis dpv:Consent ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN23" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN24a  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data in the context of citizens' initiatives, petition lists or signature 
+collections by the organizers."@en ;
+    dpv:hasPurpose hapt:dpv-CitizensInitiatives ;
+	dpv:hasResponsibleEntity hapt:dpv-CitizensInitiativeOrganiser ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN24" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN24b  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data in the context of citizens' initiatives, petition lists or signature 
+collections by the organizers."@en ;
+    dpv:hasPurpose hapt:dpv-PetitionList ;
+	dpv:hasResponsibleEntity hapt:dpv-PetitionOrganiser ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN24" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN24c  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data in the context of citizens' initiatives, petition lists or signature 
+collections by the organizers."@en ;
+    dpv:hasPurpose hapt:dpv-SignatureCollection ;
+	dpv:hasResponsibleEntity hapt:dpv-SignatureCollector ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN24" ;
+    dpv:hasJurisdiction loc:AT .
+
+Maybe incorporate 
+dpv:hasPurpose hapt:dpv-CivicParticipation ;dpv:hasContext hapt:dpv-CivicEngagement ;
+    dpv:hasContext hapt:dpv-DemocraticProcesses ;
+
+
+at:CN25a a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose hapt:sector-finance-FinancialEstimatePreparations ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25b a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose hapt:dpv-Accounting ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25c a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose hapt:dpv-Payments ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25d a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose hapt:dpv-RecordKeeping ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25e a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose sector-finance:AccountManagement ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25f a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose hapt:sector-finance-AccountOperation ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25g a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+    dpv:hasPurpose hapt:sector-finance-AncillaryAccounting ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25h a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+    dpv:hasPurpose hapt:sector-finance-AuxiliaryAccounting ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25i a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose hapt:dpv-DataEvaluation, hapt:dpv-BudgetControl ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25j a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+    dpv:hasPurpose hapt:sector-finance-LiquidityManagement ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25k a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose hapt:dpv-FinancialAudit ; 
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25l a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose hapt:dpv-DataEvaluation ;
+	dpv:hasData hapt:dpv-FinancialStatements ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN25m a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Preparation of estimates, 
+financial accounting, payment transactions, preparation of reports, operating accounts, ancillary and auxiliary accounting and evaluation of data on budget control,
+strategic controlling and liquidity management, financial statements, annual financial statements as well as audits and audits."@en ;
+	dpv:hasPurpose hapt:dpv-DataEvaluation ;
+	dpv:hasData hapt:dpv-AnnualFinancialStatements ;
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN25" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26a a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+	dpv:hasOrganisation dpv:PublicSectorOrganisation ;
+    dpv:hasPurpose hapt:sector-finance-FeeSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26b a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+	dpv:hasOrganisation dpv:PublicSectorOrganisation ;
+    dpv:hasPurpose hapt:sector-finance-TaxCollection ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26c a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+	dpv:hasOrganisation dpv:PublicSectorOrganisation ;
+    dpv:hasPurpose hapt:sector-finance-TaxPrescription ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26d a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+	dpv:hasOrganisation dpv:PublicSectorOrganisation ;
+    dpv:hasPurpose hapt:sector-finance-TaxSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26e a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-FederalGovernment ;
+    dpv:hasPurpose hapt:sector-finance-FeeSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26f a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-FederalGovernment ;
+    dpv:hasPurpose hapt:sector-finance-TaxCollection ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26g a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-FederalGovernment ;
+    dpv:hasPurpose hapt:sector-finance-TaxPrescription ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26h a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-FederalGovernment ;
+    dpv:hasPurpose hapt:sector-finance-TaxSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26i a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-Municipalities ;
+    dpv:hasPurpose hapt:sector-finance-FeeSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26j a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-Municipalities ;
+    dpv:hasPurpose hapt:sector-finance-TaxCollection ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26k a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-Municipalities ;
+    dpv:hasPurpose hapt:sector-finance-TaxPrescription ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26l a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-Municipalities ;
+    dpv:hasPurpose hapt:sector-finance-TaxSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26m a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-MunicipalityAssociations ;
+    dpv:hasPurpose hapt:sector-finance-FeeSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26n a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-MunicipalityAssociations ;
+    dpv:hasPurpose hapt:sector-finance-TaxCollection ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26o a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-MunicipalityAssociations ;
+    dpv:hasPurpose hapt:sector-finance-TaxPrescription ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26p a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-MunicipalityAssociations ;
+    dpv:hasPurpose hapt:sector-finance-TaxSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26q a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-PublicLawBody ;
+    dpv:hasPurpose hapt:sector-finance-FeeSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26r a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-PublicLawBody ;
+    dpv:hasPurpose hapt:sector-finance-TaxCollection ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26s a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-PublicLawBody ;
+    dpv:hasPurpose hapt:sector-finance-TaxPrescription ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN26t a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Prescription, collection and 
+settlement of taxes and fees regulated under public law by the federal government, states, municipalities, associations of municipalities and other bodies under public 
+law as well as their control."@en ;
+    dpv:hasEntity hapt:dpv-PublicLawBody ;
+    dpv:hasPurpose hapt:sector-finance-TaxSettlement ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN26" ;
+    dpv:hasJurisdiction loc:AT .
+
+
+at:CN27 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of personal data by funders and paying agencies in the context of the processing of public 
+subsidies, provided that no personal data within the meaning of Art. 9 and 10 GDPR are processed."@en ;
+    dpv:hasContext hapt:dpv-PublicSubsidies ;
+    dpv:hasEntity hapt:dpv-FundingAgency ;
+	dpv:isNotApplicableFor dpv:SpecialCategoryPersonalData, pd:Criminal, hapt:pd-CriminalOffences, hapt:pd-CriminalConvictions ;   
+	dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN27" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN28 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Processing of data of persons to be informed ( within the public relations and information by public 
+officials and their business apparatus sector), if there is a general need for information due to a large number of inquiries on a specific topic."@en ;
+    dpv:hasEntity hapt:dpv-PublicOfficials ;
+    dpv:hasPurpose hapt:dpv-PublicInquiryInvestigation ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN28" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN29 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Formal handling of business cases (File management and procedure management) to be provided by the 
+controller (including the storage of documents arising from this activity, settlement of fees, organization of large-scale proceedings)."@en ;
+    dpv:hasData hapt:dpv-BusinessCases ;
+    dpv:hasPurpose hapt:dpv-CaseManagement, hapt:dpv-FileManagement, hapt:dpv-FeeSettlement, hapt:ProceedingOrganisation ;
+	dpv:hasContext dpv:StorageLocation ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN29" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN30 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Data processing for holding events in the public and private sector, such as invitation and 
+registration of participants, organization of trips and stays, supply of participants and communication before and after the event, settlement of monetary benefits (fees, reimbursement of travel expenses), processing of cultural programs,
+transmission of documents and production of image and acoustic recordings in connection with the event."@en ;
+	dpv:hasEntity dpv:PrivateSectorBody, dpv:PublicSectorBody ;
+    dpv:hasPurpose hapt:dpv-AccommodationOrganisation ;
+    dpv:hasPurpose hapt:dpv-CulturalEvent ;
+    dpv:hasPurpose hapt:dpv-EventManagement ;
+    dpv:hasPurpose hapt:dpv-EventOrganisation ;
+    dpv:hasPurpose hapt:dpv-Invitations ;
+    dpv:hasPurpose hapt:dpv-MonetaryBenefitsManagement (parent for travel expense reimbursement and fee) ;
+    dpv:hasPurpose hapt:dpv-PrivateEventOrganisation ;
+    dpv:hasPurpose hapt:dpv-PrivateSectorEvent ;
+    dpv:hasPurpose hapt:dpv-PublicEventOrganisation ;
+    dpv:hasPurpose hapt:dpv-PublicSectorEvent ;
+    dpv:hasPurpose hapt:dpv-Registration ;
+    dpv:hasPurpose hapt:dpv-TravelExpenseReimbursement ;
+    dpv:hasPurpose hapt:dpv-TravelOrganisation ;
+	dpv:hasPurpose hapt:dpv-FeeCollection ;
+	dpv:hasPurpose hapt:dpv-CulturalPrograms, hapt:dpv-DocumentTransmission
+	dpv:hasData hapt:tech-ImageRecording, hapt:tech-AcousticRecording ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN30" ;
+    dpv:hasJurisdiction loc:AT .
+
+at:CN31 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Austria and which involves: Data processing for the awarding of prizes and decorations or similar awards, including the 
+related preliminary examinations."@en ;
+    dpv:hasPurpose hapt:dpv-AwardingDecorations, hapt:dpv-AwardingPrizes, hapt:dpv-PreliminaryExaminationForAwards ;
+    dct:source at:DPIANotRequiredList ;
+    dct:identifier "CN31" ;
+    dpv:hasJurisdiction loc:AT .
+
+cz:CN32 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of the Czech Republic and which involves: Processing (processing operations) of personal data of employees with a permanent 
+workplace in the territory of the Member State carried out only in the territory of the Member State, within the fulfillment of legal obligations in accounting, payroll, social and health insurance."@en ;
+    dpv:hasHumanSubject dpv:Employee ;
+	dpv:hasLocation hapt:dpv-MemberStateTerritory ;
+	dpv:hasPurpose hapt:dpv-LegalObligationFulfillment, hapt:dpv-Accounting, hapt:dpv-Payroll, hapt:dpv-SocialInsurance, hapt:dpv-HealthInsurance ;
+    dct:source cz:DPIANotRequiredList ;
+    dct:identifier "CN32" ;
+    dpv:hasJurisdiction loc:CZ .
+
+lv:CN32 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Latvia and which involves: Processing (processing operations) of personal data of employees with a permanent workplace in the 
+territory of the Member State carried out only in the territory of the Member State, within the fulfillment of legal obligations in accounting, payroll, social and health insurance."@en ;
+    dpv:hasHumanSubject dpv:Employee ;
+	dpv:hasLocation hapt:dpv-MemberStateTerritory ;
+	dpv:hasPurpose hapt:dpv-LegalObligationFulfillment, hapt:dpv-Accounting, hapt:dpv-Payroll, hapt:dpv-SocialInsurance, hapt:dpv-HealthInsurance ;
+    dct:source lv:DPIANotRequiredList ;
+    dct:identifier "CN32" ;
+    dpv:hasJurisdiction loc:LV .
+
+cz:CN33 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of the Czech Republic and which involves: Processing of personnel records of employees with a permanent workplace in the territory 
+of the Member State carried out only in the territory of the Member State."@en ;
+	dpv:hasData hapt:dpv-PersonnelRecords
+	dpv:hasHumanSubject dpv:Employee ;
+	dpv:hasLocation hapt:dpv-MemberStateTerritory ;
+    dct:source cz:DPIANotRequiredList ;
+    dct:identifier "CN33" ;
+    dpv:hasJurisdiction loc:CZ .
+
+cz:CN34 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of the Czech Republic and which involves: Processing (processing operations) of personal data of customers carried out entirely in 
+the territory of the Member State, relating to business activities (sales and provision of services, including organizing competitions and sending newsletters), carried out only in the National Language, unless it includes the processing 
+of special categories of personal data, evaluation, scoring or systematic monitoring of data subjects."@en ;
+	dpv:hasHumanSubject dpv:Customer ;
+	dpv:hasLocation hapt:dpv-MemberStateTerritory ;
+    dpv:hasPurpose dpv:ServiceProvision, hapt:dpv-Sales, hapt:dpv-CompetitionOrganisation, hapt:dpv-NewsletterDistribution ;
+	hapt:dpv-isExpressedInLanguage hapt:dpv-NationalLanguage ;
+	dpv:isNotApplicableFor dpv:SpecialCategoryPersonalData, dpv:EvaluationOfIndividuals, dpv:ScoringOfIndividuals, hapt:dpv-SystematicMonitoring ;
+    dct:source cz:DPIANotRequiredList ;
+    dct:identifier "CN34" ;
+    dpv:hasJurisdiction loc:CZ .
+
+lv:CN34 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Latvia and which involves: Processing (processing operations) of personal data of customers carried out entirely in the territory of 
+the Member State, relating to business activities (sales and provision of services, including organizing competitions and sending newsletters), carried out only in the National Language, unless it includes the processing of special categories 
+of personal data, evaluation, scoring or systematic monitoring of data subjects."@en ;
+   	dpv:hasHumanSubject dpv:Customer ;
+	dpv:hasLocation hapt:dpv-MemberStateTerritory ;
+    dpv:hasPurpose dpv:ServiceProvision, hapt:dpv-Sales, hapt:dpv-CompetitionOrganisation, hapt:dpv-NewsletterDistribution ;
+	hapt:dpv-isExpressedInLanguage hapt:dpv-NationalLanguage ;
+	dpv:isNotApplicableFor dpv:SpecialCategoryPersonalData, dpv:EvaluationOfIndividuals, dpv:ScoringOfIndividuals, hapt:dpv-SystematicMonitoring ;
+    dct:source lv:DPIANotRequiredList ;
+    dct:identifier "CN34" ;
+    dpv:hasJurisdiction loc:LV .
+
+cz:CN35 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of the Czech Republic and which involves: Processing (processing operations) associated with an individual customer visit to 
+the controller's website, including customer profiling based on their selection of items or displaying items from the offer of goods, products and services placed on the website on the controller's side. This processing does not involve 
+the processing of special categories of personal data, data of a highly personal nature (see point 4 on page 11 of the WP248 Guideline) and does not target the processing of personal data on vulnerable data subjects as a separate target group."@en ;
+    dpv:hasHumanSubject dpv:Customer ;
+	dpv:hasPurpose dpv:Profiling, hapt:dpv-OfferOfGoods, hapt:dpv-OfferOfProducts ;
+	dpv:isNotApplicableFor dpv:SpecialCategoryPersonalData, dpv:VulnerableHuman ;
+    dct:source cz:DPIANotRequiredList ;
+    dct:identifier "CN35" ;
+    dpv:hasJurisdiction loc:CZ .
+
+cz:CN36 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of the Czech Republic and which involves: Processing (processing operations) carried out by a person authorised to provide 
+healthcare services who is not in an employment relationship. This person uses the necessary personal data only to provide healthcare services to the data subject (see recital 91 of the Regulation), and there is no systematic transfer 
+to third countries, no processor is used for some processing operations on personal data of patients, or there is no sharing/linking of personal data of patients of two or more individual doctors."@en ;
+	dpv:hasEntity sector-health:HealthCareProvider ;
+	dpv:hasPurpose hapt:sector-health-HealthCareProvision ;
+	dpv:isNotApplicableFor hapt:dpv-ThirdCountryDataTransfer, dpv:Share, hapt:dpv-Link ;
+    dct:source cz:DPIANotRequiredList ;
+    dct:identifier "CN36" ;
+    dpv:hasJurisdiction loc:CZ .
+
+cz:CN37 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of the Czech Republic and which involves: Processing (processing operations) carried out by individual lawyers and notaries 
+(lawyers and notaries who are not in an employment relationship), using the necessary personal data only to provide legal services to the data subject (see recital 91 of the Regulation), and not systematically transferring them to 
+third countries, for some of the processing operations on personal data of clients, a processor is not used, or there is no sharing/linking of personal data of clients of two or more individual lawyers."@en ;
+	dpv:hasOrganisation hapt:dpv-IndividualLegalPractitioner, hapt:dpv-IndividualNotary ;
+	dpv:hasEntity sector-health:HealthCareProvider ;
+	dpv:hasPurpose sector-law:LegalAidProvision ;
+	dpv:isNotApplicableFor hapt:dpv-ThirdCountryDataTransfer, dpv:Share, hapt:dpv-Link ;
+    dct:source cz:DPIANotRequiredList ;
+    dct:identifier "CN37" ;
+    dpv:hasJurisdiction loc:CZ .
+
+cz:CN38 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of the Czech Republic and which involves: Processing (processing operations) carried out by individual natural persons providing 
+social services (persons who are not in an employment relationship), using the necessary personal data only to provide social services to the data subject, and not systematically transferring them to third countries, for some of the 
+processing operations on personal data of clients, a processor is not used, or there is no sharing/linking of personal data of clients of two or more individual social service providers."@en ;
+	dpv:hasOrganisation hapt:dpv-SocialServiceProvider ;
+	dpv:hasPurpose sector-health:SocialServicesProvision ;
+	dpv:isNotApplicableFor hapt:dpv-ThirdCountryDataTransfer, dpv:Share, hapt:dpv-Link ;
+    dct:source cz:DPIANotRequiredList ;
+    dct:identifier "CN38" ;
+    dpv:hasJurisdiction loc:CZ .
+
+fr:CN39 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Processing, implemented solely for human resources purposes and under the conditions provided 
+for by applicable regulations, for the sole purpose of managing the personnel of organizations employing fewer than 250 people, with the exception of the use of profiling."@en ;
+    dpv:hasPurpose dpv:HumanResourceManagement ;
+	dpv:hasProcessingScale hapt:dpv-LessThan250Employees ;
+	dpv:isNotApplicableFor dpv:Profiling ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN39" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN40 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Supplier relationship management processes."@en ;
+	dpv:hasPurpose hapt:dpv-SupplierRelationshipManagement ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN4" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN41 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Processing carried out under the conditions stipulated by the texts relating to the management 
+of the electoral register of municipalities"@en ;
+    dpv:hasPurpose hapt:dpv-MunicipalityElectoralRegisterManagement ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN41" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN42 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Data processing intended for the management of the activities of works councils and establishment 
+committees."@en ;
+    dpv:hasPurpose hapt:dpv-EstablishmentCommitteeActivityManagement ;
+    dpv:hasPurpose hapt:dpv-WorkCouncilActivityManagement ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN42" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN43 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Processing carried out by an association, foundation or any other non-profit institution for the 
+management of its members and donors within the framework of its usual activities, provided that the data is not sensitive."@en ;
+	dpv:hasEntity hapt:dpv-Association, hapt:dpv-Foundation, dpv:NonProfitOrganisation ;
+    dpv:hasPurpose hapt:dpv-DonorManagement ;
+    dpv:hasPurpose hapt:dpv-MemberManagement ;
+	dpv:isNotApplicableFor dpv:SensitiveData ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN43" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN44 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Processing of health data necessary for the care of a patient by a healthcare professional practicing 
+individually within a medical practice, a pharmacy or a medical biology laboratory."@en ;
+	dpv:hasPersonalData pd:Health ;
+	dpv:hasPurpose hapt:sector-health-PatientCare ;
+	dpv:hasEntity hapt:dpv-IndividualHealthcarePractitioner ;
+    dpv:hasOrganisation hapt:sector-health-MedicalLaboratory, hapt:sector-health-MedicalPractice, hapt:sector-health-Pharmacy, hapt:sector-health-MedicalBiologyLaboratory ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN44" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN45 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Data processing carried out by lawyers in the course of their individual professional practice."@en ;
+    dpv:hasEntity hapt:sector-law-IndividualLegalPractice ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN45" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN46 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Data processing carried out by the clerks of the commercial courts for the purposes of performing 
+their duties."@en ;
+    dpv:hasEntity hapt:dpv-CommercialCourtClerk ;
+    dpv:hasPurpose hapt:sector-law-LegalDuties ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN46" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN47 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Data processing carried out by notaries for the purposes of carrying out their notarial activities 
+and drafting documents for notarial offices."@en ;
+    dpv:hasEntity hapt:dpv-Notary ;
+    dpv:hasPurpose hapt:dpv-DraftingDocumentation, hapt:sector-law-NotarialActivities ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN47" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN48 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Data processing carried out by local authorities and public and private legal entities for the 
+purpose of managing school, extracurricular and early childhood services."@en ;
+    dpv:hasEntity hapt:dpv-LocalAuthority dpv:PublicSectorBody, dpv:PrivateSectorBody ;
+    dpv:hasPurpose sector-education:EducationManagement, hapt:sector-education-EarlyChildhoodServiceManagement, hapt:sector-education-ExtraCurricularServiceManagement ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN48" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN49 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Processing implemented solely for the purpose of managing physical access controls and working 
+time calculations, excluding any biometric devices. This excludes the processing of data that reveals sensitive or highly personal information."@en ;
+	dpv:hasTechnicalMeasure dpv:PhysicalAccessControlMethod ;
+	dpv:hasPurpose hapt:dpv-WorkingTimeCalculations ;
+	dpv:isNotApplicableFor hapt:tech-BiometricDevice, dpv:SensitiveData ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN49" ;
+    dpv:hasJurisdiction loc:FR .
+
+fr:CN50 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of France and which involves: Processing related to breathalyzer tests, strictly regulated by legislation and implemented 
+within the context of transport activities for the sole purpose of preventing drivers from operating a vehicle under the influence ofmalcohol or narcotics."@en ;
+    dpv:hasPurpose hapt:sector-law-RoadVehicleAlcoholTesting, hapt:sector-law-RoadVehicleDrugTesting, hapt:sector-law-RoadVehicleSubstanceImpairmentPrevention ;
+	dpv:hasData hapt:dpv-BreathalyzerTestResult ;
+    dct:source fr:DPIANotRequiredList ;
+    dct:identifier "CN50" ;
+    dpv:hasJurisdiction loc:FR .
+
+lv:CN51 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Latvia and which involves: The processing of health data necessary for the care of the patient by self-employed staff 
+working individually in the exercise of their professional duties, such as medical practitioners and healthcare professionals, provided that the processing operations do not involve systematic transfer to third countries."@en ;
+    dpv:hasData pd:Health ;
+	dpv:hasEntity hapt:dpv-IndividualHealthcarePractitioner ;
+	dpv:isNotApplicableFor hapt:dpv-ThirdCountryDataTransfer ;
+    dct:source lv:DPIANotRequiredList ;
+    dct:identifier "CN51" ;
+    dpv:hasJurisdiction loc:LV .
+
+lv:CN52 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Latvia and which involves: Data processing by lawyers, notaries, sworn bailiffs working individually and engaged in their 
+professional activities related to the obligation of professional secrecy, provided that the processing operations do not involve systematic transmission to third countries."@en ;
+    dpv:hasEntity hapt:dpv-Lawyer, hapt:dpv-Notary, hapt:dpv-SwornBailiffs ;
+    dpv:hasLegalBasis hapt:dpv-ProfessionalSecrecyObligation ;
+	dpv:isNotApplicableFor hapt:dpv-ThirdCountryDataTransfer ;
+    dct:source lv:DPIANotRequiredList ;
+    dct:identifier "CN52" ;
+    dpv:hasJurisdiction loc:LV .
+
+lv:CN53 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Latvia and which involves: Data processing carried out by an association, foundation, for the management of its members and 
+donors in the framework of its regular activities, except processing of personal data of a sensitive nature;"@en ;
+	dpv:hasEntity hapt:dpv-Association, hapt:dpv-Foundation, dpv:NonProfitOrganisation ;
+    dpv:hasPurpose hapt:dpv-DonorManagement ;
+    dpv:hasPurpose hapt:dpv-MemberManagement ;
+	dpv:isNotApplicableFor dpv:SensitiveData ;
+    dct:source lv:DPIANotRequiredList ;
+    dct:identifier "CN53" ;
+    dpv:hasJurisdiction loc:LV .
+
+lv:CN54 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Latvia and which involves: Data processing by the association of apartment owners, the co-operative society of apartments or 
+the community of apartment owners, in relation to the management of multi-apartment residential buildings and related buildings, and land, except processing on a large scale."@en ;
+    dpv:hasEntity hapt:dpv-ApartmentOwner ;
+    dpv:hasPurpose hapt:dpv-ResidentialBuildingManagement ;
+	dpv:isNotApplicableFor dpv:LargeScaleProcessing ;
+    dct:source lv:DPIANotRequiredList ;
+    dct:identifier "CN54" ;
+    dpv:hasJurisdiction loc:LV .
+
+lv:CN55 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Latvia and which involves: Processing of data for the management of physical access controls and schedules for the calculation 
+of working time, excluding special categories of personal data and/or other personal data of highly sensitive nature."@en ;
+	dpv:hasTechnicalMeasure dpv:PhysicalAccessControlMethod ;
+	dpv:hasPurpose hapt:dpv-WorkingTimeCalculations ;
+	dpv:isNotApplicableFor dpv:SensitiveData ;
+    dct:source lv:DPIANotRequiredList ;
+    dct:identifier "CN55" ;
+    dpv:hasJurisdiction loc:LV .
+
+lv:CN56 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Latvia and which involves: Processing of data in connection with checks of alcohol or narcotic substances within the framework 
+of transport activities arising from legal requirements in the law in order to verify that the driver is not under the influence of alcohol or narcotics."@en ;
+    dpv:hasPurpose hapt:sector-law-RoadVehicleAlcoholTesting, hapt:sector-law-RoadVehicleDrugTesting, hapt:sector-law-RoadVehicleSubstanceImpairmentPrevention ;
+	dpv:hasData hapt:dpv-BreathalyzerTestResult ;
+	dpv:hasPurpose hapt:sector-law-RoadVehicleDriverAlcoholLevelVerification, hapt:sector-law-RoadVehicleDriverDrugInfluenceVerification, hapt:sector-law-RoadVehicleDriverSobrietyVerification ;
+    dct:source lv:DPIANotRequiredList ;
+    dct:identifier "CN56" ;
+    dpv:hasJurisdiction loc:LV .
+
+lv:CN57 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Latvia and which involves: Processing of data in relation to collective submissions laid down in the Local Government Law."@en ;
+    dpv:hasPurpose hapt:dpv-CollectiveSubmissionsManagement ; "A collective submission allows a specific number of local residents to collectively submit an official application or initiative regarding municipal functions directly to the local council"@en (add this to definition of this concept) ;
+    dct:source lv:DPIANotRequiredList ;
+    dct:identifier "CN57" ;
+    dpv:hasJurisdiction loc:LV .
+
+es:CN58 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out strictly under the guidelines established or authorized previously, 
+by way of circulars or decisions issued by supervisory bodies, whenever the processing has not changed since it was authorized."@en ;
+    hapt:hasExemptionBasis hapt:dpv-AuthorisedProcessing ;
+    dct:source es:DPIANotRequiredList ;
+    dct:identifier "CN58" ;
+    dpv:hasJurisdiction loc:ES .
+
+es:CN59 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out strictly under the guidelines of codes of conduct approved by the 
+Commission or by supervisory bodies, whenever a full DPIA has already been carried out within a context of a validated code of conduct, and is implemented with the measures and safeguards defined in the DPIA."@en ;
+    dpv:hasTechnicalOrganisationalMeasure dpv:CodeOfConduct ;
+	dpv:hasStatus eu-gdpr:DPIAOutcomeRisksMitigated ;
+    dct:source es:DPIANotRequiredList ;
+    dct:identifier "CN59" ;
+    dpv:hasJurisdiction loc:ES .
+
+es:CN60 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing that is necessary in order to comply with a legal requirement or to complete a 
+mission being carried out in the public interest or in the exercise of official authority vested in the controller, provided that there is no duty to carry out a DPIA within the legal mandate itself, whenever a full DPIA has already 
+been performed."@en ;
+	dpv:hasStatus hapt:dpv-DPIAComplete ;
+	dpv:hasLegalBasis dpv:OfficalAuthorityOfController, dpv:PublicInterest, hapt:dpv-LegalRequirement ;
+    dct:source es:DPIANotRequiredList ;
+    dct:identifier "CN60" ;
+    dpv:hasJurisdiction loc:ES .
+
+es:CN61 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out by self-employed personnel who work on an individual basis in the 
+exercise of their professional duties, especially physicians, healthcare professionals, or lawyers, unless two or more criteria established in the list of types of data processing that require impact assessment are met."@en ;
+    dpv:hasEntity hapt:dpv-SelfEmployedPersonnel ;
+	dpv:hasEntity hapt:dpv-Physician, hapt:dpv-HealthcareProfessional, hapt:dpv-Lawyer ;
+	dct:source es:DPIANotRequiredList ;
+    dct:identifier "CN61" ;
+    dpv:hasJurisdiction loc:ES ;
+	dct:scopeNote "unless two or more criteria established in the list of types of data processing that require impact assessment are met" @en . 
+
+es:CN62 a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out in relation to the internal administration of personnel working at SMEs, 
+in order to face processing operations mandatory by law for the purposes of accounting, human resources management, payroll management, social security, and safety in the workplace, but never in relation to customer data."@en ;
+    dpv:hasPurpose hapt:dpv-InternalAdministration, hapt:dpv-Accounting, dpv:HumanResourceManagement, hapt:dpv-PayrollManagement, sector-publicservices:SocialSecurityManagement, hapt:dpv-WorkplaceSafety ;
+	dpv:hasEntity dpv:SMEOrganisation ;
+	dpv:isNotApplicableFor dpv:Customer ;
+	dct:source es:DPIANotRequiredList ;
+    dct:identifier "CN62" ;
+    dpv:hasJurisdiction loc:ES .
+
+es:CN63a a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out by owners’ associations and sub-associations in multi- occupancy properties, 
+according as these are defined at article 2 (a, b, and d) of Law 49/1960 on Horizontal Property."@en ;
+    dpv:hasPurpose hapt:dpv-ResidentialBuildingManagement ;
+    dpv:hasDataSubject hapt:dpv-ApartmentOwner ;
+    dpv:hasLocation hapt:dpv-MultiOccupancyProperty ;
+    dpv:hasApplicableLaw hapt:legal-HorizontalPropertyLaw ;
+    dpv:hasResponsibleEntity hapt:dpv-OwnersAssociation ;
+    dct:identifier "CN63" ;
+    dct:source es:DPIANotRequiredList ;
+    dpv:hasJurisdiction loc:ES .
+
+es:CN63b a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out by owners’ associations and sub-associations in multi- occupancy properties, 
+according as these are defined at article 2 (a, b, and d) of Law 49/1960 on Horizontal Property."@en ;
+    dpv:hasPurpose hapt:dpv-ResidentialBuildingManagement ;
+    dpv:hasDataSubject hapt:dpv-ApartmentOwner ;
+    dpv:hasLocation hapt:dpv-MultiOccupancyProperty ;
+    dpv:hasApplicableLaw hapt:legal-HorizontalPropertyLaw ;
+    dpv:hasResponsibleEntity hapt:dpv-OwnersSubAssociation ;
+    dct:identifier "CN63" ;
+    dct:source es:DPIANotRequiredList ;
+    dpv:hasJurisdiction loc:ES .
+
+es:CN64a  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out by professional colleges and non-profit associations in connection with the 
+data of their associates members and donors of the data controllers listed therein concerning the management of their personal data, and in the performance of their tasks, provided that the processing does not extend to sensitive data 
+such as those referred to in article 9.1 of the GDPR and that article 9.2(d) does not apply."@en ;
+    dpv:hasPurpose dpv:MemberPartnerManagement  ;
+	dpv:hasResponsibleEntity hapt:dpv-ProfessionalCollege ;
+    dpv:hasDataSubject dpv:Member ;
+	dct:source es:DPIANotRequiredList ;
+    dct:identifier "CN64" ;
+    dpv:hasJurisdiction loc:ES .
+
+es:CN64b  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out by professional colleges and non-profit associations in connection with the 
+data of their associates members and donors of the data controllers listed therein concerning the management of their personal data, and in the performance of their tasks, provided that the processing does not extend to sensitive data 
+such as those referred to in article 9.1 of the GDPR and that article 9.2(d) does not apply."@en ;
+	dpv:hasPurpose hapt:dpv-DonorManagement ;
+	dpv:hasResponsibleEntity hapt:dpv-ProfessionalCollege ;
+    dpv:hasDataSubject hapt:dpv-Donor ;
+	dct:source es:DPIANotRequiredList ;
+    dct:identifier "CN64" ;
+    dpv:hasJurisdiction loc:ES .
+
+es:CN64c  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out by professional colleges and non-profit associations in connection with the 
+data of their associates members and donors of the data controllers listed therein concerning the management of their personal data, and in the performance of their tasks, provided that the processing does not extend to sensitive data 
+such as those referred to in article 9.1 of the GDPR and that article 9.2(d) does not apply."@en ;
+	dpv:hasPurpose dpv:MemberPartnerManagement  ;
+ 	dpv:hasResponsibleEntity dpv:NonProfitOrganisation ;
+    dpv:hasDataSubject dpv:Member ;
+	dct:source es:DPIANotRequiredList ;
+    dct:identifier "CN64" ;
+    dpv:hasJurisdiction loc:ES .
+
+
+es:CN64d  a impacto:eu-gdpr-DPIANotRequiredProcess ;
+    skos:definition "A process which does not require a DPIA according to the Data Protection Authorities of Spain and which involves: Processing carried out by professional colleges and non-profit associations in connection with the 
+data of their associates members and donors of the data controllers listed therein concerning the management of their personal data, and in the performance of their tasks, provided that the processing does not extend to sensitive data
+such as those referred to in article 9.1 of the GDPR and that article 9.2(d) does not apply."@en ;
+	dpv:hasPurpose hapt:dpv-DonorManagement ;
+    dpv:hasResponsibleEntity dpv:NonProfitOrganisation ;
+    dpv:hasDataSubject hapt:dpv-Donor ;
+    dpv:hasPurpose hapt:dpv-DonorManagement ;
+	dct:source es:DPIANotRequiredList ;
+    dct:identifier "CN64" ;
+    dpv:hasJurisdiction loc:ES .
+
+
+
